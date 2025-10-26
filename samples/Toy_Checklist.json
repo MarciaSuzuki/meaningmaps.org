@@ -1,0 +1,16 @@
+{
+  "pericope_id": "Mark.1:9-10",
+  "items": [
+    {
+      "cid": "C-PTC-001",
+      "category": "participants",
+      "description": "Each pid appears \u22651 time.",
+      "acceptance": "Find participant in arguments or sec_roles.",
+      "anchors": [
+        "DU_001"
+      ],
+      "severity": "critical",
+      "status": "unverified"
+    }
+  ]
+}

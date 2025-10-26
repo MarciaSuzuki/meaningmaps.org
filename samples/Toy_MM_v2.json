@@ -1,0 +1,43 @@
+{
+  "pericope": {
+    "id": "Mark.1:9-10",
+    "textual_base": "NA28",
+    "participants": [],
+    "spine": {
+      "SET": [],
+      "BG": [],
+      "MAIN": [
+        "DU_001"
+      ],
+      "EVAL": [],
+      "peak_zone": [
+        "DU_001"
+      ]
+    }
+  },
+  "du_set": [
+    {
+      "du_id": "DU_001",
+      "bcv": [
+        "1:9a"
+      ],
+      "situation": "MAIN",
+      "peak": true,
+      "predicate": {
+        "label": "baptize",
+        "type": "event"
+      },
+      "arguments": {
+        "A0": "P.JOHN",
+        "A1": "P.JESUS"
+      },
+      "polarity": "+",
+      "tam": {
+        "tense": "past",
+        "aspect": "pfv",
+        "modality": "none"
+      }
+    }
+  ],
+  "coherence_edges": []
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meaning Maps — Shema OBT Lab</title>
+  <meta name="description" content="Meaning-first, order-neutral maps for biblical pericopes. Five-agent pipeline with schema-locked JSON and human review.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#top"><span class="logo-dot"></span> Meaning Maps</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#try">Try</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#contact" class="btn small">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <h1>Meaning-first, order-neutral maps for Oral Bible Translation</h1>
+    <p>Build, review, and verify pericope Meaning Maps with a five-agent workflow. Schema-locked JSON for accuracy; human checks for trust.</p>
+    <div class="cta">
+      <a class="btn primary" href="#try">Open the workflow</a>
+      <a class="btn ghost" href="#downloads">Download schemas</a>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#F6F5EB" d="M0,64L80,85.3C160,107,320,149,480,160C640,171,800,149,960,128C1120,107,1280,85,1360,74.7L1440,64L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"/></svg>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>What is a Meaning Map?</h2>
+    <div class="two-col">
+      <p>A Meaning Map (MM) is a language-neutral graph of a biblical pericope. It encodes predicates, roles, polarity/TAM, speech, <strong>secondary roles</strong> (within-clause adjuncts), <strong>discourse signals</strong> (<code>dm</code>), and <strong>coherence edges</strong> (partial-order relations). Built exclusively from the original Hebrew/Aramaic/Greek text, every element is anchored to BCV references.</p>
+      <p>Our five-agent pipeline keeps outputs accurate and auditable: machine steps are schema‑locked JSON; human steps provide review and approval. Nothing is added beyond the text, and surface order is left to composition via Language Archive profiles.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline" class="section alt">
+  <div class="container">
+    <h2>Pipeline (5 agents)</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>A1 — MM Builder</h3>
+        <p>Generates canonical MM JSON (schema: <code>MM_v2</code>). <em>Verbosity: Low. Reasoning: Medium.</em></p>
+      </div>
+      <div class="card">
+        <h3>A2 — MM Formatter</h3>
+        <p>Creates the human‑readable reviewer packet (Markdown). <em>Verbosity: Medium.</em></p>
+      </div>
+      <div class="card">
+        <h3>A3 — Checklist Generator</h3>
+        <p>Derives the machine checklist from MM JSON (schema: <code>MM_Checklist_v1</code>). <em>Verbosity: Low.</em></p>
+      </div>
+      <div class="card">
+        <h3>A4 — Review Facilitator</h3>
+        <p>Guides the team through the checklist vs. draft translation; outputs a compact <code>STATE_PAYLOAD</code>.</p>
+      </div>
+      <div class="card">
+        <h3>A5 — Resolution Log Exporter</h3>
+        <p>Converts <code>STATE_PAYLOAD</code> → strict JSON (schema: <code>MM_ResolutionLog_v1</code>). <em>Verbosity: Low.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="try" class="section">
+  <div class="container">
+    <h2>Try the workflow</h2>
+    <p>Use the Assistants Playground links (replace with your URLs when ready):</p>
+    <ul class="links">
+      <li><a href="#" target="_blank">Open Agent A1 — MM Builder (JSON)</a></li>
+      <li><a href="#" target="_blank">Open Agent A2 — MM Formatter</a></li>
+      <li><a href="#" target="_blank">Open Agent A3 — Checklist Generator (JSON)</a></li>
+      <li><a href="#" target="_blank">Open Agent A4 — Review Facilitator</a></li>
+      <li><a href="#" target="_blank">Open Agent A5 — Resolution Log Exporter (JSON)</a></li>
+    </ul>
+    <p class="note">Access requires OpenAI account; contact us to request shared access.</p>
+  </div>
+</section>
+
+<section id="downloads" class="section alt">
+  <div class="container">
+    <h2>Downloads</h2>
+    <div class="download-grid">
+      <a class="dl" href="MeaningMap_Pipeline_Agent_Specs_v1.pdf">Pipeline Specs (PDF)</a>
+      <a class="dl" href="schemas/MM_v2.schema.json">MM_v2 schema (Agent A1)</a>
+      <a class="dl" href="schemas/MM_Checklist_v1.schema.json">MM_Checklist_v1 schema (Agent A3)</a>
+      <a class="dl" href="schemas/MM_ResolutionLog_v1.schema.json">MM_ResolutionLog_v1 schema (Agent A5)</a>
+      <a class="dl" href="samples/Toy_MM_v2.json">Sample Meaning Map (toy)</a>
+      <a class="dl" href="samples/Toy_Checklist.json">Sample Checklist</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Questions or access requests? Send us a note.</p>
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact">
+      <div class="grid2">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email" required>
+      </div>
+      <textarea name="message" rows="5" placeholder="How can we help?" required></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+    <p class="tiny">© 2025 Shema OBT Lab • meaningmaps.org</p>
+  </div>
+</section>
+
+</body>
+</html>

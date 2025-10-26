@@ -1,0 +1,10 @@
+{
+  "strict": true,
+  "title": "MM_ResolutionLog_v1",
+  "type": "object",
+  "required": [
+    "pericope_id",
+    "summary",
+    "items"
+  ]
+}

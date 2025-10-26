@@ -1,0 +1,10 @@
+{
+  "strict": true,
+  "title": "MM_v2",
+  "type": "object",
+  "required": [
+    "pericope",
+    "du_set",
+    "coherence_edges"
+  ]
+}

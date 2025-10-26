@@ -1,0 +1,9 @@
+{
+  "strict": true,
+  "title": "MM_Checklist_v1",
+  "type": "object",
+  "required": [
+    "pericope_id",
+    "items"
+  ]
+}
